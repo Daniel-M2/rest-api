@@ -10,6 +10,6 @@ pip install "fastapi[standard]"
 
 ```shell
 fastapi dev
-# or
+# or kalo nama file nya bukan main.py 
 fastapi dev filename.py
 ```
